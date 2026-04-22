@@ -1,0 +1,26 @@
+/* Styling tambahan untuk Portal Berita */
+.navbar {
+    padding: 1rem 0;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+    color: #4b5563 !important;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.badge {
+    font-weight: 600;
+    padding: 6px 12px;
+}

@@ -8,8 +8,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.0.12/index.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="{{ asset('adminLTE/dist/css/adminlte.css') }}">
-    
-    @vite(['resources/css/app.css'])
 </head>
 <body class="register-page">
     <div class="register-box">

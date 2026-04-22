@@ -6,7 +6,6 @@
     <title>Pangestu Venture | News Portal</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
-    @vite(['resources/css/app.css'])
 </head>
 <body>
 
@@ -85,14 +84,6 @@
                         </a>
                     @endforeach
                 </div>
-            </div>
-
-            <div class="card border-0 shadow-sm rounded-4 p-4 bg-dark text-white text-center">
-                <h5 class="fw-bold mb-3">Pangestu Insight</h5>
-                <p class="small opacity-75">Dapatkan analisis pasar dan berita IT eksklusif langsung di dashboard kami.</p>
-                @guest
-                    <a href="{{ route('login') }}" class="btn btn-outline-light btn-sm w-100">Login Admin</a>
-                @endguest
             </div>
         </div>
     </div>

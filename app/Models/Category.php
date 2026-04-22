@@ -9,6 +9,9 @@ class Category extends Model
 {
     use HasFactory;
 
-    // Daftarkan kolom yang boleh diisi (Mass Assignment)
-    protected $fillable = ['name'];
+    protected $guarded = ['id'];
+    public function posts()
+    {
+        return $this->hasMany(Post::class);
+    }
 }
